@@ -1,0 +1,369 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.00,0:00:05.24,Default,,0,0,0,,{\i1}From the farthest reaches of outer space{\i0}
+Dialogue: 0,0:00:06.08,0:00:08.16,Default,,0,0,0,,{\i1}Lies an evil clan{\i0}
+Dialogue: 0,0:00:08.24,0:00:11.36,Default,,0,0,0,,{\i1}They are racing across the universe{\i0}
+Dialogue: 0,0:00:11.96,0:00:14.16,Default,,0,0,0,,{\i1}For an energy source{\i0}
+Dialogue: 0,0:00:14.24,0:00:17.20,Default,,0,0,0,,{\i1}Heroes of the world, heroes all unite{\i0}
+Dialogue: 0,0:00:18.48,0:00:20.20,Default,,0,0,0,,{\i1}They defend the Earth{\i0}
+Dialogue: 0,0:00:21.64,0:00:25.24,Default,,0,0,0,,{\i1}They defend the Earth!{\i0}
+Dialogue: 0,0:00:25.80,0:00:28.40,Default,,0,0,0,,{\i1}Aliens invading Earth for cocoa beans{\i0}
+Dialogue: 0,0:00:28.48,0:00:31.32,Default,,0,0,0,,{\i1}Prized throughout the galaxy{\i0}
+Dialogue: 0,0:00:31.40,0:00:34.88,Default,,0,0,0,,{\i1}They're coming soon, they're coming fast{\i0}
+Dialogue: 0,0:00:34.96,0:00:37.28,Default,,0,0,0,,{\i1}I don't know if we can last{\i0}
+Dialogue: 0,0:00:37.36,0:00:43.00,Default,,0,0,0,,{\i1}So we all need a savior{\i0}\N{\i1}To defend our planet Earth{\i0}
+Dialogue: 0,0:01:29.00,0:01:31.60,Default,,0,0,0,,Now, all we have to do is obtain
+Dialogue: 0,0:01:31.68,0:01:33.76,Default,,0,0,0,,{\i1}BoBoiBoy's fourth power, Fire!{\i0}
+Dialogue: 0,0:01:33.84,0:01:36.12,Default,,0,0,0,,You were the one who did this?
+Dialogue: 0,0:01:36.20,0:01:38.60,Default,,0,0,0,,Of course!\NWho else is more capable than me?
+Dialogue: 0,0:01:38.68,0:01:40.92,Default,,0,0,0,,Can you take the heat?
+Dialogue: 0,0:01:41.64,0:01:43.36,Default,,0,0,0,,-No!\N-No!
+Dialogue: 0,0:01:45.36,0:01:48.80,Default,,0,0,0,,We were so close\Nto being burned to a crisp, Mr. Boss!
+Dialogue: 0,0:01:48.88,0:01:50.60,Default,,0,0,0,,That's okay, because
+Dialogue: 0,0:01:50.68,0:01:54.20,Default,,0,0,0,,we have finally obtained\Nthe last power sample, Fire.
+Dialogue: 0,0:01:54.28,0:01:56.88,Default,,0,0,0,,DANGER: BOBOIBOT
+Dialogue: 0,0:02:01.76,0:02:03.44,Default,,0,0,0,,{\i1}Commence the final test now.{\i0}
+Dialogue: 0,0:02:03.52,0:02:04.80,Default,,0,0,0,,Okay, Mr. Boss.
+Dialogue: 0,0:02:18.84,0:02:20.00,Default,,0,0,0,,Oh no!
+Dialogue: 0,0:02:20.56,0:02:21.64,Default,,0,0,0,,Lightning Bolt!
+Dialogue: 0,0:02:32.12,0:02:33.72,Default,,0,0,0,,Well done, my robot!
+Dialogue: 0,0:02:33.80,0:02:36.48,Default,,0,0,0,,You're definitely my best robot.
+Dialogue: 0,0:02:37.20,0:02:38.80,Default,,0,0,0,,Thank you, Mr. Boss.
+Dialogue: 0,0:02:38.88,0:02:43.84,Default,,0,0,0,,Finally, the time has come for you\Nto destroy that BoBoiBoy!
+Dialogue: 0,0:02:45.96,0:02:47.24,Default,,0,0,0,,This way, Master Adu Du.
+Dialogue: 0,0:02:47.32,0:02:49.20,Default,,0,0,0,,Yes, come with me, BoBoiBot.
+Dialogue: 0,0:02:49.28,0:02:51.60,Default,,0,0,0,,Let us move onto our next plan.
+Dialogue: 0,0:03:00.80,0:03:02.56,Default,,0,0,0,,BoBoiBoy! Good morning!
+Dialogue: 0,0:03:02.64,0:03:04.48,Default,,0,0,0,,Good morning, BoBoiBoy!
+Dialogue: 0,0:03:06.24,0:03:07.48,Default,,0,0,0,,Good morning.
+Dialogue: 0,0:03:08.28,0:03:10.04,Default,,0,0,0,,Your face looks like a panda's!
+Dialogue: 0,0:03:16.56,0:03:19.08,Default,,0,0,0,,What's wrong, BoBoiBoy? Are you okay?
+Dialogue: 0,0:03:20.56,0:03:23.28,Default,,0,0,0,,I wasn't able to sleep at all last night.
+Dialogue: 0,0:03:23.36,0:03:27.04,Default,,0,0,0,,When I fell asleep,\NI kept wanting to turn into BoBoiBoy Fire.
+Dialogue: 0,0:03:27.12,0:03:29.80,Default,,0,0,0,,{\an8}Huh? Turn into BoBoiBoy Fire again?
+Dialogue: 0,0:03:29.88,0:03:32.36,Default,,0,0,0,,It's okay.\NOchobot took care of me last night.
+Dialogue: 0,0:03:41.04,0:03:42.68,Default,,0,0,0,,That's the fifth time tonight.
+Dialogue: 0,0:03:42.76,0:03:44.92,Default,,0,0,0,,You need to be patient, BoBoiBoy.
+Dialogue: 0,0:03:45.00,0:03:48.56,Default,,0,0,0,,Don't stress. Otherwise,\Nhow will you control BoBoiBoy Fire?
+Dialogue: 0,0:03:48.64,0:03:50.08,Default,,0,0,0,,How can I not stress?
+Dialogue: 0,0:03:50.16,0:03:53.56,Default,,0,0,0,,I'm not calm at all,\Nthinking about all fires I started.
+Dialogue: 0,0:03:53.64,0:03:56.20,Default,,0,0,0,,But that wasn't your fault.
+Dialogue: 0,0:03:56.28,0:03:59.28,Default,,0,0,0,,Then whose fault was it?\NI am BoBoiBoy Fire, right?
+Dialogue: 0,0:03:59.36,0:04:03.28,Default,,0,0,0,,Not so loud! What if they find out about\Nyou being the one behind them?
+Dialogue: 0,0:04:03.36,0:04:06.72,Default,,0,0,0,,Huh? Find out about what?\NWho's the one behind what?
+Dialogue: 0,0:04:07.64,0:04:09.60,Default,,0,0,0,,Nothing going on here, sir!
+Dialogue: 0,0:04:12.80,0:04:14.24,Default,,0,0,0,,Actually, I was…
+Dialogue: 0,0:04:19.68,0:04:21.04,Default,,0,0,0,,Stand up, class!
+Dialogue: 0,0:04:21.88,0:04:25.12,Default,,0,0,0,,Good morning, Teacher of Justice!
+Dialogue: 0,0:04:25.20,0:04:28.28,Default,,0,0,0,,Good morning, Teacher of Justice!
+Dialogue: 0,0:04:28.36,0:04:30.12,Default,,0,0,0,,Good morning, everyone!
+Dialogue: 0,0:04:30.20,0:04:31.40,Default,,0,0,0,,Sit down now.
+Dialogue: 0,0:04:32.80,0:04:34.24,Default,,0,0,0,,Thanks a lot, Yaya.
+Dialogue: 0,0:04:34.32,0:04:35.28,Default,,0,0,0,,All right, then.
+Dialogue: 0,0:04:35.36,0:04:39.12,Default,,0,0,0,,Since our school field\Nhas been completely burned,
+Dialogue: 0,0:04:39.20,0:04:45.40,Default,,0,0,0,,It looks like\NI'll have to replace our PE lessons with--
+Dialogue: 0,0:04:45.48,0:04:46.60,Default,,0,0,0,,A rest in the canteen?
+Dialogue: 0,0:04:46.68,0:04:47.84,Default,,0,0,0,,Doing nothing?
+Dialogue: 0,0:04:50.16,0:04:51.72,Default,,0,0,0,,What are you replacing it with?
+Dialogue: 0,0:04:51.80,0:04:54.40,Default,,0,0,0,,I'm replacing PE with--
+Dialogue: 0,0:04:54.48,0:04:55.44,Default,,0,0,0,,Listen carefully.
+Dialogue: 0,0:04:55.52,0:04:57.84,Default,,0,0,0,,Math classes!
+Dialogue: 0,0:04:57.92,0:05:01.80,Default,,0,0,0,,Hooray! Now, we'll have math\Nten times each week! Yay!
+Dialogue: 0,0:05:01.88,0:05:03.36,Default,,0,0,0,,-No!\N-No!
+Dialogue: 0,0:05:04.52,0:05:07.28,Default,,0,0,0,,And there's also one more thing.
+Dialogue: 0,0:05:07.36,0:05:10.00,Default,,0,0,0,,-Huh? One more thing?\N-Huh? One more thing?
+Dialogue: 0,0:05:10.08,0:05:13.64,Default,,0,0,0,,Yes! Do you guys remember,\Nthe mathematics quiz we did before?
+Dialogue: 0,0:05:13.72,0:05:17.48,Default,,0,0,0,,The one where all the answers\Ncaught on fire?
+Dialogue: 0,0:05:17.56,0:05:20.88,Default,,0,0,0,,Yes! Right, young one.
+Dialogue: 0,0:05:20.96,0:05:23.72,Default,,0,0,0,,It seems that all of you
+Dialogue: 0,0:05:23.80,0:05:28.52,Default,,0,0,0,,will have to retake\Nthe mathematics quiz this instant!
+Dialogue: 0,0:05:28.60,0:05:31.52,Default,,0,0,0,,Start now! Answer them all right now!
+Dialogue: 0,0:05:32.80,0:05:34.52,Default,,0,0,0,,-No!\N-No!
+Dialogue: 0,0:05:34.60,0:05:36.56,Default,,0,0,0,,RINTIS ISLAND PRIMARY SCHOOL
+Dialogue: 0,0:05:40.04,0:05:44.48,Default,,0,0,0,,Why did the mathematics quiz\Nseem so much harder this time?
+Dialogue: 0,0:05:44.56,0:05:47.72,Default,,0,0,0,,I know, right? Shouldn't it be easier\Nto take a quiz again?
+Dialogue: 0,0:05:47.80,0:05:52.12,Default,,0,0,0,,I think he just wanted to test us.\NOf course it had to be difficult.
+Dialogue: 0,0:05:52.20,0:05:55.56,Default,,0,0,0,,Yes! Difficult questions\Nwill help us become smarter.
+Dialogue: 0,0:05:58.04,0:05:58.96,Default,,0,0,0,,Yeah, right.
+Dialogue: 0,0:05:59.04,0:06:00.88,Default,,0,0,0,,They just make me feel dizzy.
+Dialogue: 0,0:06:02.76,0:06:03.92,Default,,0,0,0,,WHO IS THE ARSONIST?
+Dialogue: 0,0:06:04.24,0:06:05.64,Default,,0,0,0,,BoBoiBoy! Take a look at this!
+Dialogue: 0,0:06:06.92,0:06:08.88,Default,,0,0,0,,This is one of Adu Du's posters!
+Dialogue: 0,0:06:08.96,0:06:11.16,Default,,0,0,0,,{\an8}Huh? Adu Du's poster? What does it say?
+Dialogue: 0,0:06:12.20,0:06:14.32,Default,,0,0,0,,"Do you want to know who the arsonist is?
+Dialogue: 0,0:06:14.40,0:06:19.32,Default,,0,0,0,,Come and meet me at the location mentioned\Nat 2:00 p.m. sharp.
+Dialogue: 0,0:06:19.40,0:06:22.96,Default,,0,0,0,,I will reveal to all of you\Nthe true identity of the evil arsonist!"
+Dialogue: 0,0:06:26.00,0:06:27.88,Default,,0,0,0,,Hey, what's gotten into you?
+Dialogue: 0,0:06:28.56,0:06:31.04,Default,,0,0,0,,Sorry. Just trying to channel\Nmy inner Adu Du.
+Dialogue: 0,0:06:32.04,0:06:36.36,Default,,0,0,0,,This poster looks like propaganda\Nspread by Adu Du to defame BoBoiBoy.
+Dialogue: 0,0:06:37.04,0:06:38.48,Default,,0,0,0,,But I did cause those fires.
+Dialogue: 0,0:06:38.56,0:06:40.08,Default,,0,0,0,,Nice of you to admit it.
+Dialogue: 0,0:06:40.16,0:06:43.08,Default,,0,0,0,,Hey! Even if it's true,\NAdu Du cannot expose it!
+Dialogue: 0,0:06:43.16,0:06:47.24,Default,,0,0,0,,BoBoiBoy should confess to it himself\Nand apologize to the town, right?
+Dialogue: 0,0:06:47.32,0:06:50.12,Default,,0,0,0,,Don't worry, BoBoiBoy,\Nit's just one poster.
+Dialogue: 0,0:06:54.84,0:06:56.24,Default,,0,0,0,,WANT TO KNOW WHO THE ARSONIST IS?
+Dialogue: 0,0:06:58.64,0:07:00.52,Default,,0,0,0,,{\i1}Good afternoon, citizens of Earth!{\i0}
+Dialogue: 0,0:07:00.60,0:07:04.28,Default,,0,0,0,,{\i1}Come one, come all! Join us as we uncover{\i0}\N{\i1}the identity of the evil arsonist!{\i0}
+Dialogue: 0,0:07:04.36,0:07:06.32,Default,,0,0,0,,That's Probe! It's about to start!
+Dialogue: 0,0:07:07.48,0:07:09.40,Default,,0,0,0,,{\an8}Adu Du's going to pay for this!
+Dialogue: 0,0:07:09.48,0:07:10.32,Default,,0,0,0,,{\an8}Fang, wait up!
+Dialogue: 0,0:07:16.72,0:07:18.20,Default,,0,0,0,,Hey, where is Adu Du?
+Dialogue: 0,0:07:18.28,0:07:23.64,Default,,0,0,0,,Yes. Justice is eager to find out\Nthe true identity of the arsonist!
+Dialogue: 0,0:07:23.72,0:07:25.12,Default,,0,0,0,,{\an8}Yes, all right.
+Dialogue: 0,0:07:25.20,0:07:27.72,Default,,0,0,0,,{\an8}We're currently waiting for our VIP guest.
+Dialogue: 0,0:07:28.28,0:07:29.40,Default,,0,0,0,,{\an8}There he is!
+Dialogue: 0,0:07:31.52,0:07:33.48,Default,,0,0,0,,What's the meaning of all this?
+Dialogue: 0,0:07:34.92,0:07:38.36,Default,,0,0,0,,{\an8}Ladies and gentlemen,\Nplease let me introduce you to
+Dialogue: 0,0:07:38.44,0:07:40.24,Default,,0,0,0,,{\an8}Mr. Adu Du!
+Dialogue: 0,0:07:42.28,0:07:43.64,Default,,0,0,0,,{\an8}There he is!
+Dialogue: 0,0:07:43.72,0:07:44.92,Default,,0,0,0,,{\an8}Wow, he's so handsome!
+Dialogue: 0,0:07:45.96,0:07:50.20,Default,,0,0,0,,{\an8}Thank you to all of you\Nfor attending this important event today.
+Dialogue: 0,0:07:50.28,0:07:52.96,Default,,0,0,0,,All of you must be dying to know
+Dialogue: 0,0:07:53.04,0:07:56.12,Default,,0,0,0,,who the evil arsonist really is, right?
+Dialogue: 0,0:07:56.20,0:07:57.56,Default,,0,0,0,,Yes!
+Dialogue: 0,0:07:58.48,0:07:59.76,Default,,0,0,0,,We need to stop him fast!
+Dialogue: 0,0:07:59.84,0:08:01.76,Default,,0,0,0,,I am certain none of you can tolerate
+Dialogue: 0,0:08:01.84,0:08:04.68,Default,,0,0,0,,the arsonist's unacceptable behavior\Nany longer!
+Dialogue: 0,0:08:04.76,0:08:09.72,Default,,0,0,0,,The arsonist who destroyed your properties\Nand put your lives in danger!
+Dialogue: 0,0:08:09.80,0:08:11.24,Default,,0,0,0,,Yes, that's right!
+Dialogue: 0,0:08:11.32,0:08:16.00,Default,,0,0,0,,Then, without further ado,\NI present to you
+Dialogue: 0,0:08:16.08,0:08:20.16,Default,,0,0,0,,the arsonist of the town, BoBoiBoy!
+Dialogue: 0,0:08:22.80,0:08:25.88,Default,,0,0,0,,You're doomed, BoBoiBoy!
+Dialogue: 0,0:08:25.96,0:08:29.96,Default,,0,0,0,,Yes! He is the evil arsonist!
+Dialogue: 0,0:08:30.04,0:08:31.16,Default,,0,0,0,,That can't be true!
+Dialogue: 0,0:08:31.24,0:08:33.12,Default,,0,0,0,,Isn't that Tok Aba's grandson?
+Dialogue: 0,0:08:33.20,0:08:36.08,Default,,0,0,0,,Looks like his plan was\Nto make sure we'd be here.
+Dialogue: 0,0:08:36.16,0:08:37.72,Default,,0,0,0,,We have fallen into his trap!
+Dialogue: 0,0:08:37.80,0:08:41.48,Default,,0,0,0,,Do not think for a second that any of us\Nwould fall for your slander!
+Dialogue: 0,0:08:41.56,0:08:44.60,Default,,0,0,0,,This boy right here is my student!\NHe's a good kid!
+Dialogue: 0,0:08:44.68,0:08:46.84,Default,,0,0,0,,What proof do you have?
+Dialogue: 0,0:08:46.92,0:08:50.32,Default,,0,0,0,,Proof? Oh, you want proof?
+Dialogue: 0,0:08:50.40,0:08:51.40,Default,,0,0,0,,Sure thing.
+Dialogue: 0,0:08:51.48,0:08:55.72,Default,,0,0,0,,{\an8}See for yourselves!\NThe evil arsonist, BoBoiBoy!
+Dialogue: 0,0:08:57.64,0:09:00.16,Default,,0,0,0,,That does look like him.\NWhy is he holding a fireball?
+Dialogue: 0,0:09:00.24,0:09:04.08,Default,,0,0,0,,He definitely looks like BoBoiBoy,\Nbut something is different.
+Dialogue: 0,0:09:04.16,0:09:05.52,Default,,0,0,0,,Wait, that is BoBoiBoy!
+Dialogue: 0,0:09:05.60,0:09:06.96,Default,,0,0,0,,But it's not his fault!
+Dialogue: 0,0:09:07.04,0:09:08.04,Default,,0,0,0,,He didn't mean to!
+Dialogue: 0,0:09:08.64,0:09:10.12,Default,,0,0,0,,Yes, BoBoiBoy's overworked.
+Dialogue: 0,0:09:10.20,0:09:13.04,Default,,0,0,0,,He got so stressed from helping\Nthat he became BoBoiBoy Fire.
+Dialogue: 0,0:09:13.12,0:09:15.20,Default,,0,0,0,,It was not his fault?
+Dialogue: 0,0:09:15.28,0:09:18.96,Default,,0,0,0,,Then whose fault was it\Nthat their properties were burned?
+Dialogue: 0,0:09:19.76,0:09:23.88,Default,,0,0,0,,Now, how about we take a look\Nat BoBoiBoy Fire's evil work!
+Dialogue: 0,0:09:28.00,0:09:29.52,Default,,0,0,0,,{\i1}We are your friends!{\i0}
+Dialogue: 0,0:09:29.60,0:09:32.68,Default,,0,0,0,,{\i1}Repetitive Fireball Attack!{\i0}
+Dialogue: 0,0:09:37.40,0:09:39.72,Default,,0,0,0,,{\i1}-Get away, guys!{\i0}\N{\i1}-It's too late!{\i0}
+Dialogue: 0,0:09:48.64,0:09:50.24,Default,,0,0,0,,We should agree that
+Dialogue: 0,0:09:50.32,0:09:52.68,Default,,0,0,0,,the lives of all the people\Nof Rintis Island
+Dialogue: 0,0:09:52.76,0:09:55.48,Default,,0,0,0,,are in great danger because of him!
+Dialogue: 0,0:09:56.08,0:09:58.12,Default,,0,0,0,,That's enough, Adu Du! Stop lying already!
+Dialogue: 0,0:09:58.20,0:09:59.64,Default,,0,0,0,,You think I'm lying?
+Dialogue: 0,0:09:59.72,0:10:01.92,Default,,0,0,0,,Isn't it true, BoBoiBoy?
+Dialogue: 0,0:10:02.00,0:10:06.08,Default,,0,0,0,,He's telling the truth.\NI'm sorry, everyone.
+Dialogue: 0,0:10:07.16,0:10:08.52,Default,,0,0,0,,I didn't expect that!
+Dialogue: 0,0:10:08.60,0:10:10.12,Default,,0,0,0,,That boy sure is dangerous.
+Dialogue: 0,0:10:10.20,0:10:14.16,Default,,0,0,0,,I know that all of you\Nare disappointed by BoBoiBoy!
+Dialogue: 0,0:10:14.24,0:10:16.08,Default,,0,0,0,,I can't stand him myself!
+Dialogue: 0,0:10:16.16,0:10:21.48,Default,,0,0,0,,But I'm certain that\Nit wasn't entirely BoBoiBoy's fault.
+Dialogue: 0,0:10:21.56,0:10:23.52,Default,,0,0,0,,Sheesh, what's he trying to do now?
+Dialogue: 0,0:10:24.12,0:10:26.48,Default,,0,0,0,,BoBoiBoy is truly a good person.
+Dialogue: 0,0:10:26.56,0:10:29.84,Default,,0,0,0,,He just wants to help people\Nand use his powers
+Dialogue: 0,0:10:29.92,0:10:33.40,Default,,0,0,0,,to save Earth from evil monsters.
+Dialogue: 0,0:10:33.48,0:10:36.08,Default,,0,0,0,,We should try to understand that.
+Dialogue: 0,0:10:36.16,0:10:38.96,Default,,0,0,0,,BoBoiBoy's tired now,\Nand all stressed out.
+Dialogue: 0,0:10:39.04,0:10:41.20,Default,,0,0,0,,And without realizing it,
+Dialogue: 0,0:10:41.28,0:10:45.72,Default,,0,0,0,,he accidentally turned into BoBoiBoy Fire\Nand caused all of this destruction!
+Dialogue: 0,0:10:45.80,0:10:49.44,Default,,0,0,0,,If he turns into BoBoiBoy Fire again,\Nwhat's going to happen?
+Dialogue: 0,0:10:49.52,0:10:52.52,Default,,0,0,0,,-He's right!\N-That Fire power sure is dangerous!
+Dialogue: 0,0:10:52.60,0:10:54.56,Default,,0,0,0,,{\an8}Hey, is this all true, BoBoiBoy?
+Dialogue: 0,0:10:55.96,0:10:57.12,Default,,0,0,0,,It's true.
+Dialogue: 0,0:10:57.20,0:11:01.96,Default,,0,0,0,,It seems like all of you need a new hero.\NOne who will never get tired!
+Dialogue: 0,0:11:02.04,0:11:04.36,Default,,0,0,0,,Who doesn't need food or rest!
+Dialogue: 0,0:11:04.44,0:11:08.40,Default,,0,0,0,,And who will never get stressed\Nand turn into BoBoiBoy Fire!
+Dialogue: 0,0:11:08.48,0:11:10.48,Default,,0,0,0,,A new hero? Who? You?
+Dialogue: 0,0:11:10.56,0:11:11.52,Default,,0,0,0,,Me?
+Dialogue: 0,0:11:13.00,0:11:15.68,Default,,0,0,0,,Oh, of course I'm not the hero.
+Dialogue: 0,0:11:15.76,0:11:18.88,Default,,0,0,0,,Allow me to introduce to all of you\Nthe real hero!
+Dialogue: 0,0:11:18.96,0:11:21.84,Default,,0,0,0,,Behold, BoBoiBot!
+Dialogue: 0,0:11:29.32,0:11:32.04,Default,,0,0,0,,I am BoBoiBot, ready to serve!
+Dialogue: 0,0:11:33.24,0:11:34.20,Default,,0,0,0,,What is that thing?
+Dialogue: 0,0:11:34.28,0:11:36.56,Default,,0,0,0,,He looks exactly like you, BoBoiBoy!
+Dialogue: 0,0:11:38.64,0:11:41.36,Default,,0,0,0,,This is BoBoiBot, my newest robot!
+Dialogue: 0,0:11:41.44,0:11:44.88,Default,,0,0,0,,He was created to help people,\Nprotect Earth,
+Dialogue: 0,0:11:44.96,0:11:46.68,Default,,0,0,0,,and for all things good!
+Dialogue: 0,0:11:46.76,0:11:48.64,Default,,0,0,0,,Whoa! That's totally awesome!
+Dialogue: 0,0:11:48.72,0:11:52.68,Default,,0,0,0,,To conclude,\Nhe will take over BoBoiBoy's work!
+Dialogue: 0,0:11:52.76,0:11:55.60,Default,,0,0,0,,You've gone too far, Adu Du!
+Dialogue: 0,0:11:55.68,0:11:57.56,Default,,0,0,0,,Shadow Tiger!
+Dialogue: 0,0:11:58.88,0:12:00.04,Default,,0,0,0,,Attack!
+Dialogue: 0,0:12:01.76,0:12:03.52,Default,,0,0,0,,Shadow Claw!
+Dialogue: 0,0:12:03.60,0:12:04.92,Default,,0,0,0,,Get ready, BoBoiBot!
+Dialogue: 0,0:12:05.00,0:12:07.52,Default,,0,0,0,,Threat detected. Mode: Defensive.
+Dialogue: 0,0:12:07.60,0:12:09.28,Default,,0,0,0,,Earth Barrier 2,0!
+Dialogue: 0,0:12:14.72,0:12:16.88,Default,,0,0,0,,He has my powers?
+Dialogue: 0,0:12:17.48,0:12:20.40,Default,,0,0,0,,Yes, he has all your powers!
+Dialogue: 0,0:12:20.48,0:12:22.16,Default,,0,0,0,,And they're stronger than yours!
+Dialogue: 0,0:12:22.24,0:12:24.12,Default,,0,0,0,,Allow me to demonstrate.
+Dialogue: 0,0:12:24.20,0:12:26.00,Default,,0,0,0,,BoBoiBot, counterattack!
+Dialogue: 0,0:12:26.60,0:12:28.84,Default,,0,0,0,,Command received. Mode: Attack.
+Dialogue: 0,0:12:28.92,0:12:30.68,Default,,0,0,0,,Lightning Bolt 2,0!
+Dialogue: 0,0:12:35.28,0:12:36.68,Default,,0,0,0,,Shadow Cocoon!
+Dialogue: 0,0:12:46.64,0:12:49.32,Default,,0,0,0,,Hey, stop before I scrap that BoBoiBot!
+Dialogue: 0,0:12:49.40,0:12:52.76,Default,,0,0,0,,Can't you see the capability of BoBoiBot?
+Dialogue: 0,0:12:52.84,0:12:55.72,Default,,0,0,0,,BoBoiBot is a robot.\NI can easily turn him into food.
+Dialogue: 0,0:12:56.92,0:12:57.76,Default,,0,0,0,,Be my guest!
+Dialogue: 0,0:12:57.84,0:13:00.00,Default,,0,0,0,,Oh, you're underestimating me?
+Dialogue: 0,0:13:00.08,0:13:01.92,Default,,0,0,0,,Food Transformation Blasts!
+Dialogue: 0,0:13:02.52,0:13:04.28,Default,,0,0,0,,BoBoiBot Cyclone!
+Dialogue: 0,0:13:04.36,0:13:06.48,Default,,0,0,0,,Wind Cocoon 2,0!
+Dialogue: 0,0:13:12.88,0:13:15.32,Default,,0,0,0,,Look what you've done, Gopal!
+Dialogue: 0,0:13:16.00,0:13:17.92,Default,,0,0,0,,I'll be going home! Lots of things to do!
+Dialogue: 0,0:13:18.00,0:13:21.96,Default,,0,0,0,,Where are you going? Pay for what you did\Nto the Justice-mobile!
+Dialogue: 0,0:13:22.92,0:13:25.20,Default,,0,0,0,,It looks like\Nsomeone needs our assistance.
+Dialogue: 0,0:13:25.84,0:13:27.44,Default,,0,0,0,,You're right!
+Dialogue: 0,0:13:27.52,0:13:29.96,Default,,0,0,0,,BoBoiBot, go and apprehend him at once!
+Dialogue: 0,0:13:30.04,0:13:30.92,Default,,0,0,0,,Affirmative!
+Dialogue: 0,0:13:31.00,0:13:32.68,Default,,0,0,0,,Turn it back to normal!
+Dialogue: 0,0:13:33.28,0:13:35.32,Default,,0,0,0,,Show them what you've got and attack him!
+Dialogue: 0,0:13:35.96,0:13:38.28,Default,,0,0,0,,BoBoiBot Thunderstorm! Attack!
+Dialogue: 0,0:13:39.52,0:13:41.80,Default,,0,0,0,,Run, my dear disciple! Run!
+Dialogue: 0,0:13:46.72,0:13:48.44,Default,,0,0,0,,Please stop chasing me!
+Dialogue: 0,0:13:52.08,0:13:53.16,Default,,0,0,0,,Earth Barrier!
+Dialogue: 0,0:13:53.96,0:13:56.28,Default,,0,0,0,,Thunderstorm Slash 2,0!
+Dialogue: 0,0:14:00.64,0:14:01.72,Default,,0,0,0,,Oh no!
+Dialogue: 0,0:14:05.08,0:14:08.64,Default,,0,0,0,,Ouch, my back is in so much pain.
+Dialogue: 0,0:14:09.56,0:14:11.28,Default,,0,0,0,,That BoBoiBot is truly--
+Dialogue: 0,0:14:11.36,0:14:13.24,Default,,0,0,0,,Criminal apprehended.
+Dialogue: 0,0:14:13.32,0:14:14.24,Default,,0,0,0,,Can't you see?
+Dialogue: 0,0:14:14.32,0:14:17.16,Default,,0,0,0,,BoBoiBot has managed\Nto apprehend the criminal.
+Dialogue: 0,0:14:18.28,0:14:19.28,Default,,0,0,0,,Let go of me!
+Dialogue: 0,0:14:20.36,0:14:21.76,Default,,0,0,0,,Release Gopal, now!
+Dialogue: 0,0:14:21.84,0:14:24.76,Default,,0,0,0,,BoBoiBoy Quake! Earth Golem!
+Dialogue: 0,0:14:31.16,0:14:32.28,Default,,0,0,0,,Run!
+Dialogue: 0,0:14:37.28,0:14:39.20,Default,,0,0,0,,-Run!\N-Over there!
+Dialogue: 0,0:14:39.88,0:14:41.24,Default,,0,0,0,,Don't be afraid!
+Dialogue: 0,0:14:41.32,0:14:43.92,Default,,0,0,0,,We were just trying to help a teacher.
+Dialogue: 0,0:14:44.00,0:14:46.76,Default,,0,0,0,,Why is BoBoiBoy siding with the criminal?
+Dialogue: 0,0:14:46.84,0:14:48.60,Default,,0,0,0,,Is it because it's his friend?
+Dialogue: 0,0:14:49.36,0:14:53.16,Default,,0,0,0,,I'm sensing some sort of bias\Nin the way he's doing his duty.
+Dialogue: 0,0:14:53.24,0:14:55.12,Default,,0,0,0,,He got a good point!
+Dialogue: 0,0:14:55.20,0:14:57.68,Default,,0,0,0,,But he was just helping his friend.
+Dialogue: 0,0:14:58.28,0:14:59.20,Default,,0,0,0,,That's also true.
+Dialogue: 0,0:14:59.80,0:15:01.64,Default,,0,0,0,,Mess with his head, BoBoiBot!
+Dialogue: 0,0:15:01.72,0:15:03.40,Default,,0,0,0,,Make him break!
+Dialogue: 0,0:15:07.64,0:15:10.60,Default,,0,0,0,,You're a feeble human being, BoBoiBoy!
+Dialogue: 0,0:15:10.68,0:15:11.88,Default,,0,0,0,,You're too slow.
+Dialogue: 0,0:15:11.96,0:15:13.40,Default,,0,0,0,,What did you say?
+Dialogue: 0,0:15:23.56,0:15:24.84,Default,,0,0,0,,Crushing Punch!
+Dialogue: 0,0:15:24.92,0:15:26.24,Default,,0,0,0,,Lightning Speed!
+Dialogue: 0,0:15:26.92,0:15:30.16,Default,,0,0,0,,BoBoiBot Quake! Earth Golem 2,0!
+Dialogue: 0,0:16:02.88,0:16:04.12,Default,,0,0,0,,This is pointless.
+Dialogue: 0,0:16:05.52,0:16:09.32,Default,,0,0,0,,Anything that you can do,\NI can do even better!
+Dialogue: 0,0:16:09.40,0:16:10.80,Default,,0,0,0,,How dare you!
+Dialogue: 0,0:16:13.60,0:16:15.44,Default,,0,0,0,,What's happening to BoBoiBoy?
+Dialogue: 0,0:16:17.36,0:16:18.92,Default,,0,0,0,,Push him to his limits!
+Dialogue: 0,0:16:19.00,0:16:22.72,Default,,0,0,0,,This proves that I'm more awesome!
+Dialogue: 0,0:16:22.80,0:16:24.36,Default,,0,0,0,,You're more awesome?
+Dialogue: 0,0:16:26.04,0:16:27.44,Default,,0,0,0,,You've gone way too far!
+Dialogue: 0,0:16:29.04,0:16:30.72,Default,,0,0,0,,Oh no! That's BoBoiBoy Fire!
+Dialogue: 0,0:16:30.80,0:16:33.04,Default,,0,0,0,,I'm truly more awesome!
+Dialogue: 0,0:16:34.20,0:16:35.84,Default,,0,0,0,,I can't take it anymore!
+Dialogue: 0,0:16:36.96,0:16:38.04,Default,,0,0,0,,BoBoiBoy Fire!
+Dialogue: 0,0:16:39.76,0:16:42.08,Default,,0,0,0,,No, BoBoiBoy! Calm down!
+Dialogue: 0,0:16:42.16,0:16:43.36,Default,,0,0,0,,I need to calm down?
+Dialogue: 0,0:16:45.16,0:16:47.08,Default,,0,0,0,,Everything is going according to plan--
+Dialogue: 0,0:16:47.84,0:16:49.44,Default,,0,0,0,,Fireball Attack!
+Dialogue: 0,0:16:53.36,0:16:54.28,Default,,0,0,0,,Take that!
+Dialogue: 0,0:16:54.36,0:16:56.40,Default,,0,0,0,,Are you all right, Mr. Boss?
+Dialogue: 0,0:16:58.28,0:17:00.20,Default,,0,0,0,,Oh no, I'm badly injured.
+Dialogue: 0,0:17:00.28,0:17:02.36,Default,,0,0,0,,Please, BoBoiBot!
+Dialogue: 0,0:17:02.44,0:17:04.40,Default,,0,0,0,,He seems to be going out of control.
+Dialogue: 0,0:17:04.48,0:17:06.44,Default,,0,0,0,,Hurry and save everybody here!
+Dialogue: 0,0:17:06.52,0:17:08.64,Default,,0,0,0,,Affirmative! Leave it to me!
+Dialogue: 0,0:17:10.56,0:17:12.76,Default,,0,0,0,,Stop harming the innocent civilians!
+Dialogue: 0,0:17:13.72,0:17:15.84,Default,,0,0,0,,You're going to regret messing with me!
+Dialogue: 0,0:17:15.92,0:17:17.44,Default,,0,0,0,,Take this!
+Dialogue: 0,0:17:26.20,0:17:29.88,Default,,0,0,0,,Run! Run, everyone!
+Dialogue: 0,0:17:30.96,0:17:32.32,Default,,0,0,0,,Take everyone to safety!
+Dialogue: 0,0:17:32.40,0:17:34.80,Default,,0,0,0,,Be careful!
+Dialogue: 0,0:17:37.56,0:17:38.68,Default,,0,0,0,,Stop, BoBoiBoy!
+Dialogue: 0,0:17:39.28,0:17:41.16,Default,,0,0,0,,Huh! You are still too slow for me!
+Dialogue: 0,0:17:43.04,0:17:44.64,Default,,0,0,0,,You're getting on my nerves!
+Dialogue: 0,0:17:45.24,0:17:46.72,Default,,0,0,0,,Fire Shackles!
+Dialogue: 0,0:17:55.44,0:17:57.52,Default,,0,0,0,,Am I fast enough for you now?
+Dialogue: 0,0:17:57.60,0:17:59.48,Default,,0,0,0,,Extreme Heat!
+Dialogue: 0,0:18:04.28,0:18:05.80,Default,,0,0,0,,It's too hot--
+Dialogue: 0,0:18:05.88,0:18:07.68,Default,,0,0,0,,You're doomed now!
+Dialogue: 0,0:18:08.40,0:18:09.68,Default,,0,0,0,,That's enough, BoBoiBoy!
+Dialogue: 0,0:18:23.68,0:18:26.56,Default,,0,0,0,,BoBoiBot Fire 2,0!
+Dialogue: 0,0:18:28.40,0:18:30.76,Default,,0,0,0,,Think you're the only one\Nwho can play with fire?
+Dialogue: 0,0:18:32.80,0:18:34.72,Default,,0,0,0,,Fireball Attack!
+Dialogue: 0,0:18:38.60,0:18:39.80,Default,,0,0,0,,So hot!
+Dialogue: 0,0:18:44.52,0:18:46.36,Default,,0,0,0,,It's too hot!
+Dialogue: 0,0:18:50.40,0:18:52.64,Default,,0,0,0,,-Control the heat, BoBoiBot!\N-Affirmative.
+Dialogue: 0,0:18:57.32,0:19:00.84,Default,,0,0,0,,I have total control\Nover my Fire powers, unlike you!
+Dialogue: 0,0:19:02.08,0:19:03.88,Default,,0,0,0,,Now, take this!
+Dialogue: 0,0:19:03.96,0:19:06.96,Default,,0,0,0,,-Stop the attack, BoBoiBot!\N-Command received.
+Dialogue: 0,0:19:10.52,0:19:11.96,Default,,0,0,0,,But why?
+Dialogue: 0,0:19:12.04,0:19:14.00,Default,,0,0,0,,Why didn't we obliterate you?
+Dialogue: 0,0:19:14.08,0:19:15.72,Default,,0,0,0,,Oh, silly BoBoiBoy.
+Dialogue: 0,0:19:15.80,0:19:19.80,Default,,0,0,0,,This is just to prove that\NBoBoiBot is not as dangerous as you!
+Dialogue: 0,0:19:20.44,0:19:21.64,Default,,0,0,0,,That's right!
+Dialogue: 0,0:19:21.72,0:19:25.20,Default,,0,0,0,,I almost got hurt\Nwhen BoBoiBoy Fire went berserk!
+Dialogue: 0,0:19:25.28,0:19:29.24,Default,,0,0,0,,Yes, BoBoiBot can control his Fire powers!
+Dialogue: 0,0:19:31.92,0:19:33.48,Default,,0,0,0,,Ladies and gentlemen.
+Dialogue: 0,0:19:33.56,0:19:37.16,Default,,0,0,0,,You have just witnessed\NBoBoiBot's true capabilities.
+Dialogue: 0,0:19:37.24,0:19:40.00,Default,,0,0,0,,He's not just stronger and more efficient,
+Dialogue: 0,0:19:40.08,0:19:42.96,Default,,0,0,0,,he also has total control over his powers.
+Dialogue: 0,0:19:43.04,0:19:44.64,Default,,0,0,0,,Unlike BoBoiBoy!
+Dialogue: 0,0:19:45.52,0:19:47.32,Default,,0,0,0,,What have I done?
+Dialogue: 0,0:19:47.40,0:19:48.84,Default,,0,0,0,,This kid is dangerous!
+Dialogue: 0,0:19:50.00,0:19:51.72,Default,,0,0,0,,Are you all right, BoBoiBoy?
+Dialogue: 0,0:19:52.64,0:19:54.20,Default,,0,0,0,,Starting this day,
+Dialogue: 0,0:19:54.28,0:19:57.28,Default,,0,0,0,,BoBoiBot and I will be providing
+Dialogue: 0,0:19:57.36,0:20:00.32,Default,,0,0,0,,a local Superhero Service\Nthat is 100 percent safe!
+Dialogue: 0,0:20:00.40,0:20:01.92,Default,,0,0,0,,Ready to serve!
+Dialogue: 0,0:20:02.00,0:20:03.48,Default,,0,0,0,,One-hundred-percent safe!
+Dialogue: 0,0:20:04.92,0:20:06.80,Default,,0,0,0,,What about me, Mr. Boss?
+Dialogue: 0,0:20:06.88,0:20:08.00,Default,,0,0,0,,Go and make some drinks!
+Dialogue: 0,0:20:10.28,0:20:13.72,Default,,0,0,0,,My powers are putting everyone in danger.
+Dialogue: 0,0:20:13.80,0:20:16.00,Default,,0,0,0,,-Awesome!\N-This robot's really great!
+Dialogue: 0,0:20:16.08,0:20:17.40,Default,,0,0,0,,We're going to be safer!
+Dialogue: 0,0:20:19.20,0:20:20.92,Default,,0,0,0,,That's awesome!
+Dialogue: 0,0:20:27.84,0:20:30.76,Default,,0,0,0,,{\i1}Take my hand{\i0}
+Dialogue: 0,0:20:30.84,0:20:34.24,Default,,0,0,0,,{\i1}We're going on an adventure{\i0}
+Dialogue: 0,0:20:34.32,0:20:37.44,Default,,0,0,0,,{\i1}You'll sure enjoy it somehow{\i0}
+Dialogue: 0,0:20:37.52,0:20:41.12,Default,,0,0,0,,{\i1}There's no better time than now{\i0}
+Dialogue: 0,0:20:41.20,0:20:44.20,Default,,0,0,0,,{\i1}Don't be afraid{\i0}
+Dialogue: 0,0:20:44.28,0:20:47.68,Default,,0,0,0,,{\i1}Just leave your doubts behind{\i0}
+Dialogue: 0,0:20:47.76,0:20:50.84,Default,,0,0,0,,{\i1}It's gonna blow your mind{\i0}
+Dialogue: 0,0:20:50.92,0:20:54.60,Default,,0,0,0,,{\i1}Just let it take you away{\i0}
+Dialogue: 0,0:20:54.68,0:20:57.92,Default,,0,0,0,,{\i1}It doesn't matter if the skies are gray{\i0}
+Dialogue: 0,0:20:58.00,0:21:02.68,Default,,0,0,0,,{\i1}Come on, everybody, let's go out anyway{\i0}
+Dialogue: 0,0:21:02.76,0:21:07.40,Default,,0,0,0,,{\i1}We'll take on anything that comes our way{\i0}
+Dialogue: 0,0:21:08.12,0:21:11.12,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:11.20,0:21:14.28,Default,,0,0,0,,{\i1}Let's go for a ride{\i0}
+Dialogue: 0,0:21:14.36,0:21:18.28,Default,,0,0,0,,{\i1}We're right on time{\i0}
+Dialogue: 0,0:21:18.36,0:21:21.24,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:21.32,0:21:24.48,Default,,0,0,0,,{\i1}And I promise at all times{\i0}
+Dialogue: 0,0:21:24.56,0:21:27.92,Default,,0,0,0,,{\i1}I will stay right by your side{\i0}
+Dialogue: 0,0:21:28.00,0:21:31.12,Default,,0,0,0,,{\i1}I'll see you through every time{\i0}
+Dialogue: 0,0:21:31.20,0:21:34.72,Default,,0,0,0,,{\i1}Don't worry, hold on to me tight{\i0}
+Dialogue: 0,0:21:34.80,0:21:38.00,Default,,0,0,0,,{\i1}I will never walk out on you{\i0}
+Dialogue: 0,0:21:38.08,0:21:41.68,Default,,0,0,0,,{\i1}I will never leave!{\i0}
+Dialogue: 0,0:21:41.76,0:21:44.72,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:44.80,0:21:48.12,Default,,0,0,0,,{\i1}Let's go for a ride{\i0}
+Dialogue: 0,0:21:48.20,0:21:51.84,Default,,0,0,0,,{\i1}We're right on time{\i0}
+Dialogue: 0,0:21:51.92,0:21:55.12,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:55.20,0:21:58.88,Default,,0,0,0,,{\i1}Hang on tight{\i0}
